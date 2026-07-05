@@ -1,0 +1,16 @@
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.csproj.GenerateResource.cache
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.AssemblyInfoInputs.cache
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.AssemblyInfo.cs
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.csproj.CoreCompileInputs.cache
+C:\Mac\Home\Documents\XvO\bin\Debug\net10.0-windows\XvO.exe
+C:\Mac\Home\Documents\XvO\bin\Debug\net10.0-windows\XvO.deps.json
+C:\Mac\Home\Documents\XvO\bin\Debug\net10.0-windows\XvO.runtimeconfig.json
+C:\Mac\Home\Documents\XvO\bin\Debug\net10.0-windows\XvO.dll
+C:\Mac\Home\Documents\XvO\bin\Debug\net10.0-windows\XvO.pdb
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.Form1.resources
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.dll
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\refint\XvO.dll
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.pdb
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\XvO.genruntimeconfig.cache
+C:\Mac\Home\Documents\XvO\obj\Debug\net10.0-windows\ref\XvO.dll
